@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update dependency rollup to v4.68.8
+      hash: 7672105944742d669c9750853fb41b13f036ef20
+      body: |
+        Update rollup from 4.68.7 to 4.68.8
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 2.0.79
+  title: ""
+  date: 2026-11-28T01:53:33.457Z
+- commits:
     - subject: Update dependency lint-staged to v17.6.2
       hash: 6feb9bdafa91a4afc68a9bd13addbd265b604ca0
       body: |
