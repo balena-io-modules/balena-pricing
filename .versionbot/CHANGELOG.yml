@@ -1,4 +1,21 @@
 - commits:
+    - subject: Replace rollup with esbuild for the browser bundle
+      hash: e7d68bbdd38aa8b2266e7d2ccee371d1ef8448b2
+      body: |
+        The rollup build has emitted a broken browser/browser.js since 2.0.2:
+        the TypeScript plugin output CommonJS, so the IIFE called require()
+        and threw in browsers. esbuild bundles src/browser.ts and typed-error
+        into a working IIFE with one dependency instead of rollup, four
+        plugins and tslib.
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: joshbwlng
+      nested: []
+  version: 2.0.80
+  title: ""
+  date: 2026-12-02T01:25:33.310Z
+- commits:
     - subject: Update dependency rollup to v4.68.8
       hash: 7672105944742d669c9750853fb41b13f036ef20
       body: |

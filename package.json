@@ -1,6 +1,6 @@
 {
   "name": "@balena/balena-pricing",
-  "version": "2.0.79",
+  "version": "2.0.80",
   "description": "Balena pricing/savings calculators",
   "homepage": "https://github.com/balena-io-modules/balena-pricing#readme",
   "main": "dist",
@@ -64,7 +64,7 @@
     "_": "test/*.spec.ts"
   },
   "versionist": {
-    "publishedAt": "2026-11-28T01:53:33.533Z"
+    "publishedAt": "2026-12-02T01:25:33.387Z"
   },
   "dependencies": {
     "typed-error": "^3.2.2"

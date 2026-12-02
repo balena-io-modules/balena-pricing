@@ -4,6 +4,10 @@
 
 ## 0.0.3 - 2023-01-14
 
+## 2.0.80 - 2026-12-02
+
+* Replace rollup with esbuild for the browser bundle [joshbwlng]
+
 ## 2.0.79 - 2026-11-28
 
 * Update dependency rollup to v4.68.8 [balena-renovate[bot]]
