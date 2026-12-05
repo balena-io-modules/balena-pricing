@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update dependency lint-staged to v17.6.3
+      hash: 39725f7f44145e8f0a5ce59efedeb6fad20dbc73
+      body: |
+        Update lint-staged from 17.6.2 to 17.6.3
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 2.0.81
+  title: ""
+  date: 2026-12-05T01:08:56.973Z
+- commits:
     - subject: Replace rollup with esbuild for the browser bundle
       hash: e7d68bbdd38aa8b2266e7d2ccee371d1ef8448b2
       body: |
