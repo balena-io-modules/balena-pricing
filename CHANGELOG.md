@@ -4,6 +4,10 @@
 
 ## 0.0.3 - 2023-01-14
 
+## 2.0.82 - 2026-12-12
+
+* Update dependency lint-staged to v17.7.0 [balena-renovate[bot]]
+
 ## 2.0.81 - 2026-12-05
 
 * Update dependency lint-staged to v17.6.3 [balena-renovate[bot]]
