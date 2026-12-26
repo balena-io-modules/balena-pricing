@@ -4,6 +4,10 @@
 
 ## 0.0.3 - 2023-01-14
 
+## 2.0.85 - 2026-12-26
+
+* Update dependency lint-staged to v17.7.1 [balena-renovate[bot]]
+
 ## 2.0.84 - 2026-12-26
 
 * Update dependency rimraf to v6.1.6 [balena-renovate[bot]]
