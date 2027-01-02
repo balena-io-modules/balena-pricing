@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update dependency rimraf to v6.1.7
+      hash: bd9ae6a1ac2376cda7929ad1936604531d9c0e91
+      body: |
+        Update rimraf from 6.1.6 to 6.1.7
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 2.0.86
+  title: ""
+  date: 2027-01-02T01:01:15.101Z
+- commits:
     - subject: Update dependency lint-staged to v17.7.1
       hash: 9da2eb292a154b6838eed9ea43dcdba09fb4c946
       body: |
